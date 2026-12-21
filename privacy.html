@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AuraGlass Launcher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">AG</span>
+        <span>AuraGlass Launcher</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </nav>
+
+    <main class="doc">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 21, 2026 &bull; Developer: Pokepix Studio &bull; Package: <code>com.auraglass.launcher</code></div>
+
+      <div class="callout">
+        <strong>Summary:</strong> AuraGlass Launcher is designed as an on-device Android Home Launcher.
+        Your home layout, folders, interactive widgets, checklists, countdowns, hidden apps vault, and custom
+        preferences are stored locally on your device. We do not operate a proprietary cloud server to collect
+        or sell your personal data.
+      </div>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>The following preferences and user content are saved exclusively in local Android storage (Room / DataStore / SharedPreferences) on your device:</p>
+      <ul>
+        <li>Home Screen layout, dock configuration, folders, icon customizations, Focus Profiles, and Hidden Vault selections.</li>
+        <li>Interactive widget items (Countdown dates, To-Do checklist items, and locally picked Polaroid photo URIs).</li>
+        <li>Theme Studio choices, glass refraction parameters, and language settings.</li>
+      </ul>
+      <p>If you choose to export a JSON layout backup (AuraGlass Pro), the backup file is written only to the location you explicitly pick through Android's system file picker.</p>
+
+      <h2>2. Android Permissions and How They Are Used</h2>
+      <p>AuraGlass Launcher requests permissions strictly for visible, user-initiated launcher features:</p>
+      <ul>
+        <li><strong>Installed Apps (<code>QUERY_ALL_PACKAGES</code> &amp; <code>REQUEST_DELETE_PACKAGES</code>):</strong> Required core functionality of an Android Home Launcher to display, organize, search, launch, and uninstall apps installed on your device. Your app list is never transmitted off-device.</li>
+        <li><strong>Notification Access (Optional, <code>NotificationListenerService</code>):</strong> Used locally to display unread app badge counts and live media playback controls on your Home Screen and Control Center.</li>
+        <li><strong>Contacts &amp; Calendar (Optional):</strong> Used strictly on-device when enabled so Spotlight Search can surface matching contacts or upcoming events, and so the Calendar widget can display today's schedule.</li>
+        <li><strong>Approximate Location (Optional):</strong> Used solely when you enable the Weather widget to query current weather conditions via Open-Meteo / BigDataCloud reverse geocoding.</li>
+        <li><strong>Display Over Other Apps (Optional, <code>SYSTEM_ALERT_WINDOW</code>):</strong> Used only if you enable the optional floating Control Center Edge Handle.</li>
+        <li><strong>Modify System Settings (Optional, <code>WRITE_SETTINGS</code>):</strong> Used only when adjusting screen brightness from the Control Center slider.</li>
+        <li><strong>Wallpaper &amp; Biometric (Optional):</strong> Used to apply Studio HD / Live Wallpapers to your Home or Lock Screen and to lock your Hidden Apps Vault using Android's system biometric prompt.</li>
+      </ul>
+
+      <h2>3. Advertising, Consent (UMP) &amp; Advertising ID</h2>
+      <p>
+        The free version of AuraGlass Launcher displays limited, non-intrusive ads inside Settings using
+        <strong>Google AdMob</strong> (Google LLC). Before requesting ads in regions subject to GDPR/EEA/UK
+        privacy regulations, AuraGlass presents Google's User Messaging Platform (UMP) consent form so you can
+        choose whether to allow personalized or non-personalized ads, and you can update your privacy choices
+        anytime inside Settings.
+      </p>
+      <p>
+        Google AdMob may collect device identifiers (including the Android Advertising ID, <code>AD_ID</code>),
+        approximate IP-based location, and ad interaction metrics in accordance with
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+        Upgrading to <strong>AuraGlass Pro</strong> completely disables ad initialization and removes all ads.
+      </p>
+
+      <h2>4. In-App Purchases &amp; Subscriptions</h2>
+      <p>
+        Optional AuraGlass Pro upgrades (Monthly, Yearly, and Lifetime) are processed entirely through
+        <strong>Google Play Billing</strong>. Pokepix Studio never sees or stores your credit card or payment credentials.
+      </p>
+
+      <h2>5. Weather Network Requests</h2>
+      <p>
+        When the Weather widget is active, AuraGlass requests weather forecast data from public weather APIs
+        (<code>open-meteo.com</code>) using either your manually entered city name or approximate coordinates if
+        you granted location permission.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        AuraGlass Launcher is a general-audience personalization utility and is not directed to children under 13.
+        We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Data Deletion &amp; Control</h2>
+      <p>
+        Because AuraGlass stores your launcher data locally and requires no account registration, you can erase
+        all app data at any time via <strong>Android Settings &rarr; Apps &rarr; AuraGlass Launcher &rarr; Storage &rarr; Clear data</strong>
+        or by uninstalling the application.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect new features or legal requirements.
+        Updates will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or data practices, please contact Pokepix Studio at
+        <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a>.
+      </p>
+    </main>
+
+    <footer class="footer">
+      <div>&copy; 2026 Pokepix Studio &bull; AuraGlass Launcher</div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
