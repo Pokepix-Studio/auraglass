@@ -4,89 +4,141 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AuraGlass Launcher — Optical Liquid Glass Home Launcher for Android</title>
-  <meta name="description" content="AuraGlass Launcher brings real-time optical Liquid Glass shaders, 1-Tap Theme Studio, GPU Live Wallpapers, Smart Widgets, and a fast Control Center to Android." />
+  <meta name="description" content="Transform your Android Home Screen with real-time AGSL Liquid Glass shaders, 1-Tap Theme Studio, GPU Live Wallpapers, Interactive Glass Widgets, and a floating Control Center." />
+  <link rel="icon" type="image/png" href="icon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <nav class="nav">
+  <header class="topbar">
+    <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <span class="brand-badge">AG</span>
+        <img src="icon.png" alt="AuraGlass Launcher App Icon" />
         <span>AuraGlass Launcher</span>
       </a>
-      <div class="nav-links">
+      <nav class="nav-links">
         <a class="active" href="index.html">Overview</a>
         <a href="support.html">Support &amp; FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-      </div>
-    </nav>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
+    </div>
+  </header>
 
+  <main class="container">
     <section class="hero">
-      <div class="pill">Native Kotlin &bull; Jetpack Compose &bull; Real-Time AGSL Shaders</div>
-      <h1>Optical Liquid Glass, crafted for Android.</h1>
-      <p class="subtitle">
-        AuraGlass Launcher pairs physically inspired glass refraction, 1-Tap Theme Studio,
-        GPU-accelerated Live Wallpapers, interactive widgets, and a floating Control Center
-        in an ultra-fluid, local-first Android Home Launcher.
-      </p>
-      <div class="cta-row">
-        <a class="btn primary" href="support.html">Get Support &amp; Setup Guide</a>
-        <a class="btn secondary" href="privacy.html">Read Privacy Policy</a>
+      <div>
+        <span class="pill">Native Kotlin &bull; Jetpack Compose &middot; AGSL Shaders &middot; Android</span>
+        <h1>Optical Liquid Glass, Crafted for Android</h1>
+        <p class="lead">
+          <strong>AuraGlass Launcher</strong> pairs real-time optical glass refraction with butter-smooth 60/120Hz performance. Switch your entire Home &amp; Lock Screen look in one tap with <strong>Theme Studio</strong>, pin interactive Countdown, Checklist, and Polaroid widgets, and open a floating <strong>Control Center</strong> over any app—100% local-first.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#features">Explore Features</a>
+          <a class="btn" href="#screenshots">Inside AuraGlass</a>
+          <a class="btn" href="support.html">Support &amp; FAQ</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat-item">
+            <strong>10 Themes + 25 Walls</strong>
+            <span>1-Tap Studio &amp; 9 Live 3D</span>
+          </div>
+          <div class="stat-item">
+            <strong>100% Local-First</strong>
+            <span>Biometric Vault &amp; JSON Backup</span>
+          </div>
+          <div class="stat-item">
+            <strong>12 Languages</strong>
+            <span>EN · VI · ES · FR · DE · JA · KO · ZH</span>
+          </div>
+        </div>
+      </div>
+      <div class="phone-frame">
+        <img src="shot-01.png" alt="AuraGlass Launcher Liquid Glass Home Screen" />
       </div>
     </section>
 
-    <section class="grid">
-      <article class="card">
-        <h3>1-Tap Theme Studio</h3>
-        <p>Switch wallpapers, glass material, icon appearance, and Lock Screen sync in one tap across 10 curated optical themes.</p>
-      </article>
-      <article class="card">
-        <h3>GPU Live Wallpapers &amp; Studio HD</h3>
-        <p>9 animated 3D and morphing Live Wallpapers running in an isolated GPU process alongside 16 ultra-sharp offline Studio HD scenes.</p>
-      </article>
-      <article class="card">
-        <h3>Interactive Glass Widgets</h3>
-        <p>Pin frosted Calendar, Weather, Countdown, To-Do Checklist, and Polaroid Flip photo stacks directly onto your Home Screen.</p>
-      </article>
-      <article class="card">
-        <h3>Control Center &amp; Edge Handle</h3>
-        <p>Instant quick-settings glass overlay accessible from the Home Screen or over any app via an optional customizable edge handle.</p>
-      </article>
-      <article class="card">
-        <h3>Instant Spotlight &amp; App Library</h3>
-        <p>Search apps, on-device contacts, calendar events, and quick math calculations locally with zero cloud indexing.</p>
-      </article>
-      <article class="card">
-        <h3>Privacy-First Architecture</h3>
-        <p>All home layouts, hidden vault locks, checklists, and preferences stay 100% on your device with optional JSON backup.</p>
-      </article>
-    </section>
+    <div id="features" class="section-header">
+      <h2 class="section-title">Engineered for Optical Depth &amp; Effortless Speed</h2>
+      <p class="section-sub">Hardware-accelerated glass rendering designed to stay silky smooth without draining battery.</p>
+    </div>
 
-    <section class="gallery" aria-label="App screenshots">
-      <figure class="shot">
-        <img src="assets/home-screen.jpg" alt="AuraGlass Launcher Home Screen with Liquid Glass widgets" loading="lazy" />
-        <figcaption>Liquid Glass Home &amp; Widgets</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="assets/theme-studio.jpg" alt="AuraGlass 1-Tap Theme Studio with Lock Screen sync" loading="lazy" />
-        <figcaption>1-Tap Theme Studio &amp; Live 3D</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="assets/control-center.jpg" alt="AuraGlass floating Control Center overlay" loading="lazy" />
-        <figcaption>Floating Control Center Overlay</figcaption>
-      </figure>
-    </section>
+    <div class="grid">
+      <div class="card">
+        <span class="card-badge">1-Tap Theme Studio</span>
+        <h3>Complete Home &amp; Lock Screen Themes</h3>
+        <p>Apply coordinated glass materials, icon appearances, and static HD or Live 3D wallpapers in one tap—with an optional switch to sync your Lock Screen automatically.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">GPU Wallpapers</span>
+        <h3>9 Live 3D &amp; 16 Studio HD Wallpapers</h3>
+        <p>Choose from 3-stage Ken Burns morphing scenes, sculpted silk waves, and aurora curtains rendered in an isolated GPU wallpaper process for zero Home Screen stutter.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Interactive Widgets</span>
+        <h3>Countdown, Checklists &amp; Polaroid Flip</h3>
+        <p>Pin frosted Calendar, Weather, Smart Stacks, Event Countdowns, tappable To-Do Checklists, and multi-photo Polaroid Flip stacks right on your Home Screen.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Control Center</span>
+        <h3>Floating Glass Controls Anywhere</h3>
+        <p>Adjust brightness, volume, flashlight, Wi-Fi, Bluetooth, and live media playback from the Home Screen or over any app using the optional customizable Edge Handle.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Spotlight &amp; Focus</span>
+        <h3>Instant Local Search &amp; Focus Profiles</h3>
+        <p>Swipe down to search apps, contacts, calendar events, and quick math locally, or switch Focus Profiles to curate Work, Personal, and Minimal Home pages.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Privacy &amp; Backup</span>
+        <h3>Biometric Hidden Vault &amp; JSON Export</h3>
+        <p>Protect private apps behind fingerprint or face unlock with zero mandatory sign-in, and export or restore your complete Home layout cleanly via JSON.</p>
+      </div>
+    </div>
 
-    <footer class="footer">
-      <div>&copy; 2026 Pokepix Studio &bull; <code>com.auraglass.launcher</code></div>
+    <div id="screenshots" class="section-header">
+      <h2 class="section-title">Inside AuraGlass Launcher</h2>
+      <p class="section-sub">Real on-device captures showing Liquid Glass widgets, 1-Tap Theme Studio, Control Center, and Wallpapers.</p>
+    </div>
+
+    <div class="shots">
+      <div class="shot-card">
+        <img src="shot-01.png" alt="AuraGlass Liquid Glass Home Screen and Widgets" />
+        <strong>Liquid Glass Home</strong>
+        <span>Frosted Widgets &amp; Optical Dock</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-02.png" alt="AuraGlass 1-Tap Theme Studio with Lock Screen Sync" />
+        <strong>1-Tap Theme Studio</strong>
+        <span>10 Curated Bundles &amp; Sync</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-03.png" alt="AuraGlass Floating Control Center Overlay" />
+        <strong>Control Center</strong>
+        <span>Glass Overlay Over Any App</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-04.png" alt="AuraGlass Live 3D and Studio HD Wallpapers" />
+        <strong>Live &amp; Studio HD</strong>
+        <span>9 Live 3D &amp; 16 Offline HD</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-05.png" alt="AuraGlass Optical Context Menu and App Actions" />
+        <strong>Optical Menus</strong>
+        <span>Quick Actions &amp; Icon Editor</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pokepix Studio &middot; AuraGlass Launcher (<code>com.auraglass.launcher</code>). Optical Liquid Glass Home Launcher for Android.</div>
       <div class="footer-links">
+        <a href="support.html">Support &amp; FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-        <a href="support.html">Support</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
         <a href="app-ads.txt">app-ads.txt</a>
       </div>
-    </footer>
-  </div>
+    </div>
+  </footer>
 </body>
 </html>
