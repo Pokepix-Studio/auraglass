@@ -57,3 +57,19 @@ footer{padding:12px 0 42px;text-align:center;font-size:15px}
 /* Bound the decorative glass reflections without clipping the phones. */
 body{overflow-x:clip}
 @media(max-width:480px){.actions{font-size:15px;gap:8px}.actions a{padding:12px}}
+
+.install{display:flex;align-items:center;gap:24px;margin-top:28px}
+.install .actions:first-child{margin-top:0}
+.install figure,.install details{margin:0;text-align:center;font-size:14px;font-weight:600;color:var(--blue)}
+.install figure{flex:0 0 151px;border:1px solid white;background:#ffffff80;border-radius:23px;padding:7px;box-shadow:0 8px 22px #365aa81a}
+.qr{display:block;border-radius:16px;margin:auto}
+.install figcaption{margin-top:5px}
+.install details{display:none}
+@media(max-width:1000px){
+ .install{display:block;margin-top:22px}
+ .install figure{display:none}
+ .install details{display:block;text-align:inherit}
+ .install summary{cursor:pointer;padding:12px 0}
+ .install .qr{width:180px;height:180px}
+}
+@media(min-width:761px) and (max-width:1000px){.install .qr{margin:0}}
