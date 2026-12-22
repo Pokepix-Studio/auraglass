@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — AuraGlass Launcher</title>
-  <meta name="description" content="Privacy Policy for AuraGlass Launcher explaining local-first data storage, Android launcher permissions, Google AdMob UMP consent, and Google Play Billing." />
+  <title>Privacy Policy — Aura Glass</title>
+  <meta name="description" content="Privacy Policy for Aura Glass explaining local-first data storage, Android launcher permissions, Google AdMob UMP consent, and Google Play Billing." />
   <link rel="icon" type="image/png" href="icon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -12,8 +12,8 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <img src="icon.png" alt="AuraGlass Launcher Icon" />
-        <span>AuraGlass Launcher</span>
+        <img src="icon.png" alt="Aura Glass Icon" />
+        <span>Aura Glass</span>
       </a>
       <nav class="nav-links">
         <a href="index.html">Overview</a>
@@ -26,16 +26,16 @@
 
   <main class="container">
     <article class="doc-shell">
-      <span class="pill mint">100% Local-First Launcher</span>
+      <span class="pill mint">Device storage and online services</span>
       <h1>Privacy Policy</h1>
       <p><strong>Effective Date:</strong> December 21, 2026 &middot; <strong>Developer:</strong> Pokepix Studio &middot; <strong>Package:</strong> <code>com.auraglass.launcher</code></p>
 
       <div class="callout mint">
-        <strong>Privacy Summary:</strong> AuraGlass Launcher stores your Home Screen layout, folders, interactive widgets, checklists, countdowns, Hidden Vault selections, and preferences locally on your Android device. Pokepix Studio does not operate a cloud server to collect, profile, or sell your personal data.
+        <strong>Privacy Summary:</strong> Aura Glass stores your Home Screen layout, folders, interactive widgets, checklists, countdowns, Hidden Vault selections, and preferences locally on your Android device. Pokepix Studio does not operate a cloud server to collect, profile, or sell your personal data.
       </div>
 
       <h2>1. Data Stored Locally on Your Device</h2>
-      <p>Your launcher state and widget entries are saved exclusively in local Android storage (Room, DataStore, and SharedPreferences):</p>
+      <p>Your launcher state and widget entries are saved in Android storage (Room, DataStore, and SharedPreferences):</p>
       <ul>
         <li>Home Screen pages, dock apps, folders, custom icon styles, Focus Profiles, and Hidden Apps Vault entries.</li>
         <li>Interactive widget data including Countdown targets, To-Do Checklist items, and locally selected Polaroid photo URIs.</li>
@@ -45,18 +45,19 @@
 
       <h2>2. Android Permissions &amp; On-Device Usage</h2>
       <ul>
-        <li><strong>Installed Apps (<code>QUERY_ALL_PACKAGES</code> &amp; <code>REQUEST_DELETE_PACKAGES</code>):</strong> Core functionality required for an Android Home Launcher to list, organize, search, launch, and uninstall apps installed on your device. Your installed app list never leaves your phone.</li>
-        <li><strong>Notification Access (Optional, <code>NotificationListenerService</code>):</strong> Used strictly on-device to display unread app badge counts and live media playback controls in the Dynamic Pill and Control Center.</li>
-        <li><strong>Contacts &amp; Calendar (Optional):</strong> Used locally when enabled so Spotlight Search can surface matching contacts or upcoming events and the Calendar widget can display today's agenda.</li>
-        <li><strong>Approximate Location (Optional):</strong> Used only when you enable the Weather widget to fetch local weather conditions from Open-Meteo and reverse-geocode city names via BigDataCloud.</li>
+        <li><strong>Installed Apps (<code>QUERY_ALL_PACKAGES</code> &amp; <code>REQUEST_DELETE_PACKAGES</code>):</strong> Core functionality required for an Android Home Launcher to list, organize, search, launch, and uninstall apps installed on your device. App discovery runs on your phone. An exported layout can include identifiers of apps in that layout.</li>
+        <li><strong>Notification Access (Optional, <code>NotificationListenerService</code>):</strong> Used on the device for badge counts, notification previews and media playback controls.</li>
+        <li><strong>Contacts &amp; Calendar (Optional):</strong> If you grant access, Spotlight can find matching contacts locally. The Calendar widget can show your next event.</li>
+        <li><strong>Location (Optional):</strong> When you choose local weather, coordinates are sent to Open-Meteo for forecasts and may be sent to BigDataCloud for city names. City searches also send the entered place name to Open-Meteo.</li>
+        <li><strong>Web search (Optional):</strong> Choosing the web search action opens a Google search for your query in your browser.</li>
         <li><strong>Display Over Other Apps (Optional, <code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely when you enable the optional floating Control Center Edge Handle.</li>
         <li><strong>Modify System Settings (Optional, <code>WRITE_SETTINGS</code>):</strong> Used solely to adjust screen brightness from the Control Center slider.</li>
-        <li><strong>Wallpaper &amp; Biometric (Optional):</strong> Used to apply Studio HD / Live Wallpapers to your Home or Lock Screen and to lock your Hidden Vault using Android's system BiometricPrompt.</li>
+        <li><strong>Wallpaper &amp; Biometric (Optional):</strong> Used to apply Studio HD / Live Wallpapers to your Home or Lock Screen and to request device authentication when available and enabled. Hiding an app in Aura Glass does not block access from Android or other launchers.</li>
       </ul>
 
       <h2>3. Advertising, UMP Consent &amp; Advertising ID</h2>
       <p>
-        The free version of AuraGlass Launcher shows limited, non-intrusive ads inside Settings powered by
+        The free version of Aura Glass shows limited, non-intrusive ads inside Settings powered by
         <strong>Google AdMob</strong> (Google LLC). In regions covered by GDPR/EEA/UK privacy laws, AuraGlass
         displays Google's User Messaging Platform (UMP) consent form before requesting ads so you can choose
         personalized or non-personalized ads and update your privacy preferences anytime inside Settings.
@@ -65,7 +66,7 @@
         Google AdMob may process device identifiers (including the Android Advertising ID, <code>AD_ID</code>),
         approximate IP-based location, and ad interaction metrics under
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
-        Upgrading to <strong>AuraGlass Pro</strong> completely disables ad initialization and removes all ads.
+        Upgrading to <strong>AuraGlass Pro</strong> removes ads from Settings.
       </p>
 
       <h2>4. In-App Purchases &amp; Subscriptions</h2>
@@ -76,15 +77,14 @@
 
       <h2>5. Children's Privacy</h2>
       <p>
-        AuraGlass Launcher is a general-audience personalization utility and is not directed at children under 13.
+        Aura Glass is a general-audience personalization utility and is not directed at children under 13.
         We do not knowingly collect personal information from children.
       </p>
 
       <h2>6. Data Deletion &amp; Control</h2>
       <p>
-        Because AuraGlass requires no account and keeps launcher data on-device, you can permanently erase all
-        app data anytime via <strong>Android Settings → Apps → AuraGlass Launcher → Storage → Clear data</strong>
-        or by uninstalling the app.
+        Because Aura Glass requires no account and keeps launcher data on-device, you can clear local launcher data via <strong>Android Settings → Apps → Aura Glass → Storage → Clear data</strong>
+        or by uninstalling the app. Delete exported backups separately from the location you selected.
       </p>
 
       <h2>7. Contact Us</h2>
@@ -97,7 +97,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>&copy; 2026 Pokepix Studio &middot; AuraGlass Launcher (<code>com.auraglass.launcher</code>). Optical Liquid Glass Home Launcher for Android.</div>
+      <div>&copy; 2026 Pokepix Studio &middot; Aura Glass (<code>com.auraglass.launcher</code>). Optical Liquid Glass Home Launcher for Android.</div>
       <div class="footer-links">
         <a href="support.html">Support &amp; FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
